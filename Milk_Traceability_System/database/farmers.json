@@ -1,0 +1,44 @@
+[
+    {
+        "farmer_id": "F001",
+        "name": "Ramesh Kumar",
+        "village": "Green Village",
+        "phone": "9876543210"
+    },
+    {
+        "farmer_id": "F002",
+        "name": "Suresh Patel",
+        "village": "Lake Town",
+        "phone": "9876543211"
+    },
+    {
+        "farmer_id": "F003",
+        "name": "Anita Devi",
+        "village": "Hill Colony",
+        "phone": "9876543212"
+    },
+    {
+        "farmer_id": "F004",
+        "name": "Karthik Raj",
+        "village": "River Side",
+        "phone": "9876543213"
+    },
+    {
+        "farmer_id": "F005",
+        "name": "Meena Sharma",
+        "village": "Sunrise Nagar",
+        "phone": "9876543214"
+    },
+    {
+        "farmer_id": "F3042",
+        "name": "madesh",
+        "village": "country side",
+        "phone": "6384729223"
+    },
+    {
+        "farmer_id": "F7096",
+        "name": "ramesh",
+        "village": "town",
+        "phone": "9876547878"
+    }
+]

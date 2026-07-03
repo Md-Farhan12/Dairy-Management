@@ -1,0 +1,18 @@
+[
+  {
+    "product_id": "PR001",
+    "batch_id": "B001",
+    "product_name": "Toned Milk",
+    "pack_size": "500 ml",
+    "manufacture_date": "2026-06-26",
+    "expiry_date": "2026-07-03"
+  },
+  {
+    "product_id": "PR002",
+    "batch_id": "B002",
+    "product_name": "Full Cream Milk",
+    "pack_size": "1 L",
+    "manufacture_date": "2026-06-27",
+    "expiry_date": "2026-07-04"
+  }
+]

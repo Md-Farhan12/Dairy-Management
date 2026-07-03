@@ -1,0 +1,29 @@
+[
+  {
+    "report_id": "Q001",
+    "batch_id": "B001",
+    "fat_percent": 4.2,
+    "snf_percent": 8.6,
+    "temperature": "4°C",
+    "quality": "Good",
+    "test_date": "2026-06-25"
+  },
+  {
+    "report_id": "Q002",
+    "batch_id": "B002",
+    "fat_percent": 3.9,
+    "snf_percent": 8.4,
+    "temperature": "4°C",
+    "quality": "Good",
+    "test_date": "2026-06-26"
+  },
+  {
+    "report_id": "Q003",
+    "batch_id": "B003",
+    "fat_percent": 4.5,
+    "snf_percent": 8.8,
+    "temperature": "5°C",
+    "quality": "Excellent",
+    "test_date": "2026-06-27"
+  }
+]

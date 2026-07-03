@@ -1,0 +1,14 @@
+[
+  {
+    "center_id": "C001",
+    "name": "Central Milk Collection",
+    "location": "Green Village",
+    "manager": "Arun Kumar"
+  },
+  {
+    "center_id": "C002",
+    "name": "Fresh Dairy Collection",
+    "location": "Lake Town",
+    "manager": "Priya Sharma"
+  }
+]

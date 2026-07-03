@@ -1,0 +1,47 @@
+[
+  {
+    "batch_id": "B001",
+    "farmer_id": "F001",
+    "collection_center": "C001",
+    "date": "2026-06-25",
+    "quantity_liters": 120,
+    "fat_percent": 4.2,
+    "status": "Packaged"
+  },
+  {
+    "batch_id": "B002",
+    "farmer_id": "F002",
+    "collection_center": "C001",
+    "date": "2026-06-26",
+    "quantity_liters": 95,
+    "fat_percent": 3.9,
+    "status": "Processed"
+  },
+  {
+    "batch_id": "B003",
+    "farmer_id": "F003",
+    "collection_center": "C002",
+    "date": "2026-06-27",
+    "quantity_liters": 150,
+    "fat_percent": 4.5,
+    "status": "Quality Checked"
+  },
+  {
+    "batch_id": "B004",
+    "farmer_id": "F004",
+    "collection_center": "C002",
+    "date": "2026-06-28",
+    "quantity_liters": 110,
+    "fat_percent": 4.0,
+    "status": "Collected"
+  },
+  {
+    "batch_id": "B005",
+    "farmer_id": "F005",
+    "collection_center": "C001",
+    "date": "2026-06-29",
+    "quantity_liters": 130,
+    "fat_percent": 4.3,
+    "status": "Collected"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "process_id": "P001",
+    "batch_id": "B001",
+    "process_type": "Pasteurization",
+    "plant": "Main Dairy Plant",
+    "process_date": "2026-06-26",
+    "status": "Completed"
+  },
+  {
+    "process_id": "P002",
+    "batch_id": "B002",
+    "process_type": "Homogenization",
+    "plant": "Main Dairy Plant",
+    "process_date": "2026-06-27",
+    "status": "Completed"
+  }
+]
